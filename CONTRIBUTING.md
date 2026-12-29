@@ -22,6 +22,6 @@ The CLI walks you through creating a HAXsite or a web component. To work on HAX 
 Maintainers review every PR before merging.
 
 ## Talk with us
-Join us on [Discord](https://discord.gg/EKYJAjqGhf) or watch walkthroughs on [YouTube](https://www.youtube.com/@haxtheweb).
+Join us on [Discord](https://discord.gg/aCGxmRHEJP) or watch walkthroughs on [YouTube](https://www.youtube.com/@haxtheweb).
 
 By participating you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
