@@ -29,4 +29,4 @@ Three ways in. Full walkthrough: **[haxtheweb.org/get-started](https://haxtheweb
 [haxtheweb.org](https://haxtheweb.org) · [hax.cloud](https://hax.cloud) · [browser.hax.cloud](https://browser.hax.cloud) · [learn.hax.cloud](https://learn.hax.cloud) · [webcomponents.hax.cloud](https://webcomponents.hax.cloud) · [art.hax.cloud](https://art.hax.cloud)
 
 ## Get involved
-[Contribute](https://haxtheweb.org/contribute) · [Issues](https://github.com/haxtheweb/issues/issues) · [Discord](https://discord.gg/EKYJAjqGhf) · [YouTube](https://www.youtube.com/@haxtheweb) · or open Search and commands (the goggles) in any HAX space and type "Issue"
+[Contribute](https://haxtheweb.org/contribute) · [Issues](https://github.com/haxtheweb/issues/issues) · [Discord](https://discord.gg/aCGxmRHEJP) · [YouTube](https://www.youtube.com/@haxtheweb) · or open Search and commands (the goggles) in any HAX space and type "Issue"
